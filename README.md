@@ -1,4 +1,5 @@
-### Memini Controlador 2
+### Memini
+![Imagem da obra](memini.jpg)
 
 Projeto Arduino para controlar uma obra interativa: ao detectar a presença da mão em um sensor de toque por alguns segundos, o sistema aciona luzes (via relé) e reproduz um áudio usando o DFPlayer Mini. O ciclo permanece ativo por um tempo configurável e, ao final, o Arduino é reiniciado automaticamente para o próximo visitante.
 
@@ -107,5 +108,6 @@ If the relay switches mains voltage, follow electrical safety practices and use 
 ---
 
 Observação/Note: A imagem de interação mostrada na descrição do projeto ilustra a sequência de ativação por toque, iluminação e registro visual durante o ciclo.
+
 
 
